@@ -1,3 +1,5 @@
+[Открыть в браузере](https://daurenulydaulet.github.io/dala-caravan/) · [Весь курс](https://daurenulydaulet.github.io/dala-history/)
+
 # Караван в Отрар
 
 Доставьте из Тараза хотя бы два тюка за 10 дней. Впереди шесть переходов. Цены, сроки и расход воды условны.
